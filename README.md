@@ -148,13 +148,9 @@ Red Hat Enterprise Linux, Amazon Linux, Apache, PHP, WordPress, React, JavaScrip
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="48%" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ankitsingh2002&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitsingh2002&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ankitsingh2002&amp;theme=tokyonight&amp;hide_border=true" width="48%" />
 
 </div>
 
