@@ -1,175 +1,226 @@
+
 <div align="center">
 
-<img src="https://vercel.app" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=210&section=header&text=Ankit%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AWS%20Cloud%20Engineer%20%7C%20Cloud%20Infrastructure%20%26%20Architecture&descAlignY=62&descSize=15" width="100%" />
 
-<h1>Hi, I'm Ankit Singh 👋</h1>
+# Hi, I'm Ankit Singh 👋
 
-<p><strong>AWS Cloud Engineer · Cloud Infrastructure & Architecture · Linux & Networking</strong></p>
+### AWS Cloud Engineer | Cloud Infrastructure & Architecture | Linux & Networking
 
-<p>I design, deploy, and manage reliable, secure, and highly available cloud infrastructure on AWS—focusing on automation, zero-downtime deployments, and operational resilience.</p>
-
-<p>
-  <a href="https://github.com">Repositories</a> ·
-  <a href="https://linkedin.com">LinkedIn</a> ·
-  <a href="mailto:ankit05singh2002@gmail.com">Email</a> ·
-  <a href="https://github.com">Portfolio</a>
-</p>
+Building scalable, secure, highly available and automated cloud infrastructure using AWS.
 
 <p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+<a href="https://github.com/ankitsingh2002">GitHub</a> •
+<a href="https://linkedin.com">LinkedIn</a> •
+<a href="mailto:ankit05singh2002@gmail.com">Email</a>
 </p>
+
+<img src="https://img.shields.io/badge/AWS-Cloud%20Engineering-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Cloud-Infrastructure-2496ED?style=for-the-badge&logo=icloud&logoColor=white" />
+<img src="https://img.shields.io/badge/DevOps-Automation-326CE5?style=for-the-badge&logo=docker&logoColor=white" />
 
 </div>
 
 ---
 
-## About me
+## 👨‍💻 About Me
 
 I'm an **AWS Cloud Engineer** passionate about architecting scalable cloud infrastructure, automating deployments, and solving complex networking challenges across Red Hat Enterprise Linux and Amazon Linux environments.
 
-- **Core focus:** Multi-AZ architectures, VPC networking, Infrastructure as Code (CloudFormation), and database migrations.
-- **Hands-on engineering:** Built zero-downtime Blue-Green pipelines, serverless REST APIs, and hybrid data sync workflows.
-- **Engineering interests:** Cloud security, FinOps (cost optimization), disaster recovery, and observability.
-- **Location:** Asansol, West Bengal, India · Open to Cloud Engineering and DevOps opportunities.
-
-## At a glance
-
-| Area | Focus |
-| --- | --- |
-| Cloud & Compute | AWS (EC2, VPC, ALB, Auto Scaling, Lambda, API Gateway) |
-| Storage & CDN | S3, EBS, EFS, CloudFront, Route 53, Origin Access Control (OAC) |
-| Databases & Migration | RDS, PostgreSQL, MySQL, Redshift, AWS DMS, AWS DataSync |
-| IaC & Automation | CloudFormation, YAML, JSON, Bash Scripting |
-| OS & Monitoring | Red Hat Enterprise Linux (RHEL), Amazon Linux, CloudWatch Agent |
-| Education | B.Tech in Electronics & Communication Engineering, Asansol Engineering College · 8.20/10 CGPA |
-
-## Technical skills
-
-**Cloud & Networking:** AWS, Multi-AZ VPC, Public/Private Subnets, NAT Gateway, VPC Peering, ALB, Auto Scaling, Route 53, CloudFront
-
-**Storage & Databases:** Amazon S3, EBS, EFS (NFS), Amazon RDS, PostgreSQL, MySQL, Redshift, AWS DMS (CDC), AWS DataSync
-
-**Infrastructure as Code & Scripting:** AWS CloudFormation, YAML, JSON, Bash Shell Scripting
-
-**Security & Observability:** IAM Least Privilege, Security Groups, Bucket Policies, OAC, Unified CloudWatch Agent, CloudWatch Logs & Alarms
-
-**Systems & Web Stack:** Red Hat Enterprise Linux (RHEL), Amazon Linux, Apache HTTP Server, PHP, WordPress, React, JavaScript, Git, GitHub
+- ☁️ **Core Focus:** Multi-AZ architectures, VPC networking, CloudFormation and database migrations.
+- ⚙️ **Hands-on Engineering:** Zero-downtime Blue-Green deployments, serverless REST APIs and hybrid data synchronization.
+- 🔐 **Engineering Interests:** Cloud security, FinOps, disaster recovery and observability.
+- 📍 **Location:** Asansol, West Bengal, India.
+- 💼 **Career Interests:** AWS Cloud Engineering, Cloud Infrastructure and DevOps.
 
 ---
 
-## Experience
+## ⚡ At a Glance
 
-### Project Manager · Livspace
-
-*Feb 2025 – Apr 2026*
-
-- Led end-to-end project lifecycles including planning, cross-functional execution, risk mitigation, and final delivery.
-- Managed resource allocation, budget governance, vendor workflows, and strict SLA compliance.
-
-### Web Development Intern (React) · Clothbuddies
-
-*Nov 2024 – Dec 2024*
-
-- Built responsive frontend components using React and JavaScript and integrated RESTful APIs.
-- Collaborated on version-controlled software delivery workflows using Git and GitHub.
+| Area | Technologies & Expertise |
+|---|---|
+| Cloud & Compute | AWS EC2, VPC, ALB, Auto Scaling, Lambda, API Gateway |
+| Storage & CDN | S3, EBS, EFS, CloudFront, Route 53, OAC |
+| Databases | RDS, PostgreSQL, MySQL, Redshift |
+| Migration | AWS DMS, CDC, AWS DataSync |
+| IaC & Automation | CloudFormation, YAML, JSON, Bash |
+| Operating Systems | RHEL, Amazon Linux |
+| Monitoring | CloudWatch Agent, Logs, Alarms |
+| Education | B.Tech ECE – 8.20 CGPA |
 
 ---
 
-## Featured cloud engineering projects
+## 🛠️ Technical Skills
 
-### 01 | Multi-AZ Three-Tier AWS Infrastructure
+### ☁️ Cloud & Networking
+AWS, EC2, VPC, Multi-AZ, Public/Private Subnets, NAT Gateway, VPC Peering, ALB, Auto Scaling, Route 53, CloudFront.
 
-*Stack:* `AWS CloudFormation` `VPC` `EC2` `ALB` `Auto Scaling` `EFS` `Amazon Linux`
+### 💾 Storage & Databases
+Amazon S3, EBS, EFS (NFS), Amazon RDS, PostgreSQL, MySQL, Redshift, AWS DMS, AWS DataSync.
 
-- Designed modular YAML CloudFormation templates to provision a fault-tolerant three-tier network across multiple Availability Zones.
-- Configured public/private subnet segmentation, NAT Gateways, custom route tables, and security group isolation across tiers.
-- Integrated an Application Load Balancer with Auto Scaling EC2 instances and health checks for high availability.
+### ⚙️ Infrastructure as Code & Scripting
+AWS CloudFormation, YAML, JSON, Bash Shell Scripting.
 
-### 02 | End-to-End Database Migration & Continuous Replication
+### 🔐 Security & Observability
+IAM Least Privilege, Security Groups, Bucket Policies, Origin Access Control, CloudWatch Agent, CloudWatch Logs & Alarms.
 
-*Stack:* `AWS DMS` `Amazon RDS` `PostgreSQL` `VPC` `Security Groups`
-
-- Migrated an on-premises PostgreSQL database to managed Amazon RDS inside isolated private subnets.
-- Configured DMS replication instances, endpoints, and Change Data Capture (CDC) tasks for continuous synchronization with minimal downtime.
-
-### 03 | Serverless REST API & Event-Driven Backend
-
-*Stack:* `AWS Lambda` `API Gateway` `IAM` `CloudWatch` `JSON`
-
-- Built a pay-per-use serverless REST API backend connecting API Gateway HTTP endpoints to AWS Lambda functions.
-- Enforced least-privilege IAM execution roles and integrated CloudWatch logging for diagnostics and monitoring.
-
-### 04 | Secure Global Content Delivery Architecture
-
-*Stack:* `CloudFront` `Amazon S3` `OAC` `Bucket Policies` `HTTPS`
-
-- Configured Amazon CloudFront with a private S3 origin using Origin Access Control (OAC) and restrictive bucket policies.
-- Enabled low-latency global static asset delivery enforced over HTTPS.
-
-### 05 | Production LAMP Stack & WordPress Deployment
-
-*Stack:* `Amazon Linux` `RHEL` `Apache` `MySQL` `PHP` `WordPress` `EC2`
-
-- Provisioned Linux EC2 instances configured with Apache HTTP Server, PHP modules, and a MySQL backend for WordPress hosting.
+### 🖥️ Systems & Web Technologies
+Red Hat Enterprise Linux, Amazon Linux, Apache, PHP, WordPress, React, JavaScript, Git, GitHub.
 
 ---
 
-## Advanced cloud engineering labs
+## 🚀 Featured Cloud Engineering Projects
 
-- **Zero-Downtime Blue-Green Deployment:** Operated parallel Blue (v1) and Green (v2) EC2/EBS environments with ALB target group traffic shifting and rapid rollback.
-- **Centralized Shared Storage (EFS):** Mounted a Multi-AZ Amazon EFS filesystem across scaled Linux EC2 instances over NFS (TCP 2049).
-- **Hybrid Data Migration (AWS DataSync):** Automated checksum-verified incremental synchronization between on-premises storage, S3, and EFS.
-- **Deep Observability (CloudWatch Agent):** Configured custom JSON agents on Linux EC2 to stream `/var/log/messages`, `/var/log/secure`, memory, and disk metrics to CloudWatch.
-- **Cross-VPC Network Peering:** Connected isolated VPCs using non-overlapping CIDRs, custom route tables, and restrictive security groups.
+### 01. Multi-AZ Three-Tier AWS Infrastructure
 
-## How I approach engineering
+**Tech Stack:** AWS CloudFormation | VPC | EC2 | ALB | Auto Scaling | EFS
 
-- **Reliability first:** design across multiple Availability Zones with automated health checks and failover paths.
-- **Security by design:** enforce least-privilege IAM roles, private subnets, security group chaining, and Origin Access Control.
-- **Automate everything:** codify infrastructure in CloudFormation and Bash to eliminate manual drift.
-- **Cost & observability:** monitor custom system metrics and right-size resources for operational efficiency.
+- Designed modular YAML CloudFormation templates for fault-tolerant three-tier infrastructure.
+- Configured public/private subnet segmentation, NAT Gateways and custom route tables.
+- Integrated Application Load Balancer with Auto Scaling EC2 instances and health checks.
 
-## GitHub activity
+### 02. End-to-End Database Migration & Continuous Replication
+
+**Tech Stack:** AWS DMS | Amazon RDS | PostgreSQL | VPC
+
+- Migrated an on-premises PostgreSQL database to Amazon RDS.
+- Configured DMS replication instances and database endpoints.
+- Implemented Change Data Capture (CDC) for continuous synchronization with minimal downtime.
+
+### 03. Serverless REST API & Event-Driven Backend
+
+**Tech Stack:** AWS Lambda | API Gateway | IAM | CloudWatch
+
+- Built serverless REST API endpoints using API Gateway and Lambda.
+- Implemented least-privilege IAM execution roles.
+- Integrated CloudWatch logging for monitoring and diagnostics.
+
+### 04. Secure Global Content Delivery Architecture
+
+**Tech Stack:** CloudFront | Amazon S3 | OAC | HTTPS
+
+- Configured CloudFront with a private S3 origin.
+- Implemented Origin Access Control and restrictive bucket policies.
+- Enabled secure global static content delivery over HTTPS.
+
+### 05. Production LAMP Stack & WordPress Deployment
+
+**Tech Stack:** Amazon Linux | RHEL | Apache | MySQL | PHP | WordPress | EC2
+
+- Provisioned Linux EC2 instances.
+- Configured Apache HTTP Server, PHP modules and MySQL backend.
+- Deployed WordPress application on Linux infrastructure.
+
+---
+
+## 🔬 Advanced Cloud Engineering Labs
+
+- **Zero-Downtime Blue-Green Deployment:** Parallel Blue and Green EC2/EBS environments with ALB target group traffic shifting and rollback.
+- **Centralized Shared Storage (EFS):** Multi-AZ EFS mounted across Linux EC2 instances using NFS.
+- **Hybrid Data Migration (AWS DataSync):** Incremental synchronization between on-premises storage, S3 and EFS.
+- **Deep Observability (CloudWatch Agent):** Linux system logs, memory and disk metrics monitoring.
+- **Cross-VPC Network Peering:** Connected isolated VPCs using non-overlapping CIDRs and custom route tables.
+
+---
+
+## 🏗️ My Engineering Principles
+
+- **Reliability First:** Multi-AZ architecture, health checks and failover.
+- **Security by Design:** Least-privilege IAM, private subnets and restrictive security policies.
+- **Automation:** Infrastructure as Code with CloudFormation and Bash.
+- **Cost Optimization:** Resource right-sizing and cloud cost monitoring.
+- **Observability:** Centralized logs, metrics and CloudWatch alarms.
+
+---
+
+## 💻 Technologies & Tools
 
 <div align="center">
 
-<img height="170" src="https://vercel.app" />
-<img height="170" src="https://vercel.app" />
-
-<img width="96%" src="https://vercel.app" />
+<img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,git,github,js,react,php,mysql,postgres,html,css" />
 
 </div>
 
-## Education
+---
 
-**Bachelor of Technology (B.Tech) — Electronics & Communication Engineering**  
-Asansol Engineering College, West Bengal · 2020–2024  
-CGPA: **8.20 / 10** · Relevant coursework: Computer Networks, Operating Systems, Database Management Systems, Computer Architecture, and Systems Programming.
-
-## Let's connect
-
-I'm open to **AWS Cloud Engineer**, **Cloud Infrastructure**, and **DevOps** opportunities—feel free to explore my repositories or reach out!
-
-- **Email:** [ankit05singh2002@gmail.com](mailto:ankit05singh2002@gmail.com)
-- **LinkedIn:** [Ankit Singh](https://linkedin.com)
-- **GitHub:** [@ankitsingh2002](https://github.com)
-- **Portfolio:** [Ankit-Portfolio](https://github.com)
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://komarev.com" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ankitsingh2002&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<em>Build. Automate. Scale. Secure. — Engineering reliable cloud infrastructure, one architecture at a time.</em>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitsingh2002&theme=tokyo-night&hide_border=true" />
 
-<img src="https://vercel.app" width="100%" />
+</div>
+
+---
+
+## 💼 Professional Experience
+
+### Project Manager | Livspace
+*February 2025 – April 2026*
+
+- Led end-to-end project lifecycles, planning and cross-functional execution.
+- Managed resource allocation, budget governance and vendor workflows.
+- Ensured risk mitigation and SLA compliance.
+
+### Web Development Intern (React) | Clothbuddies
+*November 2024 – December 2024*
+
+- Developed responsive frontend components using React and JavaScript.
+- Integrated RESTful APIs.
+- Collaborated using Git and GitHub version control.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech) – Electronics & Communication Engineering**
+
+Asansol Engineering College, West Bengal
+
+- Duration: 2020–2024
+- CGPA: **8.20 / 10**
+- Relevant Coursework: Computer Networks, Operating Systems, DBMS, Computer Architecture and Systems Programming.
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to opportunities in:
+
+- AWS Cloud Engineering
+- Cloud Infrastructure Engineering
+- DevOps Engineering
+- Linux System Administration
+
+<p align="center">
+<a href="mailto:ankit05singh2002@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/ankitsingh2002">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=ankitsingh2002&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
+
+<br/><br/>
+
+**Build. Automate. Scale. Secure.**
+
+*Engineering reliable cloud infrastructure, one architecture at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=120&section=footer" width="100%" />
 
 </div>
