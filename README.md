@@ -98,24 +98,24 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 ---
 ## 🚀 Featured Cloud Projects
 
-### 1. [Highly Available 3-Tier Web Application Architecture on AWS](https://github.com/AWS-3-Tier-Web-App-Architecture)
+### 1. [Highly Available 3-Tier Web Application Architecture on AWS]
 > **Tech Stack:** `AWS VPC` • `EC2` • `ALB` • `Auto Scaling` • `RDS (PostgreSQL)` • `CloudFormation` • `NAT Gateway` • `Amazon Linux`
 * Designed a fault-tolerant **Multi-AZ 3-Tier VPC architecture** isolating web, application, and database layers across public and private subnets.
 * Automated core networking infrastructure (VPC, Subnets, Route Tables, IGW, NAT Gateway, Elastic IP) using **AWS CloudFormation**.
 * Configured **Application Load Balancer (ALB)** with health checks and Auto Scaling Groups for high availability and automatic failover.
 
-### 2. [Serverless Employee Management Web Application](https://github.com?tab=repositories)
+### 2. [Serverless Employee Management Web Application]
 > **Tech Stack:** `AWS Lambda` • `API Gateway` • `DynamoDB` • `S3` • `IAM` • `React / JavaScript`
 * Built a fully serverless CRUD web application eliminating server management overhead using **API Gateway** and **AWS Lambda**.
 * Modeled low-latency NoSQL storage in **Amazon DynamoDB** with fine-grained **IAM execution roles** following least-privilege principles.
 * Hosted the static frontend on **Amazon S3** with CORS-enabled RESTful API integration.
 
-### 3. [Enterprise Database Migration & Replication (On-Premises to AWS RDS)](https://github.com?tab=repositories)
+### 3. [Enterprise Database Migration & Replication (On-Premises to AWS RDS)]
 > **Tech Stack:** `AWS DMS` • `Amazon RDS (PostgreSQL)` • `VPC Peering` • `pgAdmin` • `CloudWatch`
 * Executed database migration from on-premises PostgreSQL to **Amazon RDS** using **AWS Database Migration Service (DMS)**.
 * Configured continuous data replication (CDC) and cross-VPC connectivity using **VPC Peering** with minimal cutover downtime.
 
-### 4. [Production LAMP Stack & High-Availability WordPress Hosting](https://github.com?tab=repositories)
+### 4. [Production LAMP Stack & High-Availability WordPress Hosting]
 > **Tech Stack:** `EC2` • `Amazon EFS` • `RDS` • `CloudFront` • `RHEL / Amazon Linux` • `PHP`
 * Deployed a scalable LAMP stack architecture backed by **Amazon EFS** for shared persistent file storage across multiple EC2 instances.
 * Accelerated global content delivery and reduced origin latency by integrating **Amazon CloudFront** CDN caching.
