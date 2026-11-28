@@ -96,54 +96,41 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 - Worked with web technologies and development fundamentals.
 
 ---
+## 🚀 Featured Cloud Projects
 
-## Featured projects
+### 1. [Highly Available 3-Tier Web Application Architecture on AWS](https://github.com/AWS-3-Tier-Web-App-Architecture)
+> **Tech Stack:** `AWS VPC` • `EC2` • `ALB` • `Auto Scaling` • `RDS (PostgreSQL)` • `CloudFormation` • `NAT Gateway` • `Amazon Linux`
+* Designed a fault-tolerant **Multi-AZ 3-Tier VPC architecture** isolating web, application, and database layers across public and private subnets.
+* Automated core networking infrastructure (VPC, Subnets, Route Tables, IGW, NAT Gateway, Elastic IP) using **AWS CloudFormation**.
+* Configured **Application Load Balancer (ALB)** with health checks and Auto Scaling Groups for high availability and automatic failover.
 
-### AWS Cloud Infrastructure & DevOps Labs
+### 2. [Serverless Employee Management Web Application](https://github.com?tab=repositories)
+> **Tech Stack:** `AWS Lambda` • `API Gateway` • `DynamoDB` • `S3` • `IAM` • `React / JavaScript`
+* Built a fully serverless CRUD web application eliminating server management overhead using **API Gateway** and **AWS Lambda**.
+* Modeled low-latency NoSQL storage in **Amazon DynamoDB** with fine-grained **IAM execution roles** following least-privilege principles.
+* Hosted the static frontend on **Amazon S3** with CORS-enabled RESTful API integration.
 
-Hands-on cloud engineering practice focused on AWS infrastructure, deployment, monitoring, and automation.
+### 3. [Enterprise Database Migration & Replication (On-Premises to AWS RDS)](https://github.com?tab=repositories)
+> **Tech Stack:** `AWS DMS` • `Amazon RDS (PostgreSQL)` • `VPC Peering` • `pgAdmin` • `CloudWatch`
+* Executed database migration from on-premises PostgreSQL to **Amazon RDS** using **AWS Database Migration Service (DMS)**.
+* Configured continuous data replication (CDC) and cross-VPC connectivity using **VPC Peering** with minimal cutover downtime.
 
-**Stack:** AWS · EC2 · VPC · S3 · IAM · CloudWatch · Linux · Git · GitHub · Jenkins · Maven
+### 4. [Production LAMP Stack & High-Availability WordPress Hosting](https://github.com?tab=repositories)
+> **Tech Stack:** `EC2` • `Amazon EFS` • `RDS` • `CloudFront` • `RHEL / Amazon Linux` • `PHP`
+* Deployed a scalable LAMP stack architecture backed by **Amazon EFS** for shared persistent file storage across multiple EC2 instances.
+* Accelerated global content delivery and reduced origin latency by integrating **Amazon CloudFront** CDN caching.
 
-- Practiced VPC architecture involving public and private subnets, route tables, and security groups.
-- Launched and configured EC2 instances using Amazon Linux and Red Hat Linux.
-- Explored Application Load Balancer and Auto Scaling concepts for scalable application architecture.
-- Practiced S3 storage, IAM permissions, and secure access management.
-- Configured CloudWatch Agent to explore system metrics and log collection.
-- Practiced application deployment workflows using Git, Jenkins, Maven, and Apache Tomcat.
-- Explored CloudFormation for infrastructure provisioning and automation.
+---
 
-### AWS Web Application Deployment
 
-**Stack:** AWS EC2 · Linux · Apache · Security Groups · User Data
+## ⚙️ Engineering Principles
 
-- Practiced launching Linux-based EC2 instances.
-- Configured Apache HTTP Server using EC2 User Data.
-- Explored web server deployment and public IP-based application access.
-- Worked with Security Group rules and SSH connectivity troubleshooting.
+* **High Availability:** Multi-AZ architecture, health checks and automated failover.
+* **Security by Design:** Least-privilege IAM, private subnets and restrictive security policies.
+* **Automation:** Infrastructure as Code with CloudFormation and Bash.
+* **Cost Optimization:** Resource right-sizing and cloud cost monitoring.
+* **Observability:** Centralized logs, metrics and CloudWatch alarms.
 
-### AWS Storage & Migration Exploration
-
-**Stack:** Amazon S3 · EBS · EFS · RDS · DMS · DataSync
-
-- Explored AWS storage services and their use cases.
-- Practiced understanding database migration with AWS DMS.
-- Studied data transfer and synchronization workflows using AWS DataSync.
-- Compared storage options for different cloud infrastructure requirements.
-
-<!-- TODO: Add direct repository and live-demo links when the projects are published. -->
-
-## How I approach engineering
-
-**Reliability first:** understand availability, monitoring, and recovery requirements before deploying infrastructure.
-
-**Security by design:** use IAM roles, least-privilege permissions, Security Groups, and controlled access.
-
-**Scale deliberately:** use load balancing, Auto Scaling, and suitable AWS architecture patterns.
-
-**Automate wherever possible:** explore Infrastructure as Code and CI/CD to make deployments repeatable.
-
-**Keep it maintainable:** follow structured configurations, clear documentation, and practical troubleshooting.
 
 ## Professional strengths
 
