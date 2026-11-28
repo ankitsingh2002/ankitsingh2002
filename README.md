@@ -158,8 +158,7 @@ Hands-on cloud engineering practice focused on AWS infrastructure, deployment, m
 <div align="center">
 <img height="170" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true" />
 <img height="170" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitsingh2002&layout=compact&langs_count=6&theme=transparent&hide_border=true" />
-<img width="96%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitsingh2002&theme=github-compact&hide_border=true" />
-</div>
+
 
 ## Education
 
