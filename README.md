@@ -156,8 +156,16 @@ Hands-on cloud engineering practice focused on AWS infrastructure, deployment, m
 ## GitHub activity
 
 <div align="center">
-<img height="170" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true" />
-<img height="170" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitsingh2002&layout=compact&langs_count=6&theme=transparent&hide_border=true" />
+<img height="170" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=ayush30s\&show\_icons=true\&include\_all\_commits=true\&rank\_icon=github\&theme=transparent\&hide\_border=true" />
+<img height="170" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush30s\&layout=compact\&langs\_count=6\&theme=transparent\&hide\_border=true" />
+<img width="96%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ayush30s\&theme=github-compact\&hide\_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayush30s/ayush30s/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayush30s/ayush30s/output/github-snake.svg" />
+  <img alt="Snake animation following my GitHub contribution graph" src="https://raw.githubusercontent.com/ayush30s/ayush30s/output/github-snake.svg" />
+</picture>
+</div>
+
 
 
 ## Education
