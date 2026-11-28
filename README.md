@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://vercel.app" width="100%" alt="Ankit Singh — AWS Cloud Engineer" />
+<img src="https://vercel.app" width="100%" />
 
 <h1>Hi, I'm Ankit Singh 👋</h1>
 
@@ -16,14 +16,14 @@
 </p>
 
 <p>
-  <img src="https://shields.io" alt="AWS" />
-  <img src="https://shields.io" alt="CloudFormation" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Red Hat" />
-  <img src="https://shields.io" alt="Bash" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
 </p>
 
 </div>
@@ -41,12 +41,14 @@ I'm an **AWS Cloud Engineer** passionate about architecting scalable cloud infra
 
 ## At a glance
 
-- **Cloud & Compute:** AWS (EC2, VPC, ALB, Auto Scaling, Lambda, API Gateway)
-- **Storage & CDN:** S3, EBS, EFS, CloudFront, Route 53, Origin Access Control (OAC)
-- **Databases & Migration:** RDS, PostgreSQL, MySQL, Redshift, AWS DMS, AWS DataSync
-- **IaC & Automation:** CloudFormation, YAML, JSON, Bash Scripting
-- **OS & Monitoring:** Red Hat Enterprise Linux (RHEL), Amazon Linux, CloudWatch Agent
-- **Education:** B.Tech in Electronics & Communication Engineering, Asansol Engineering College · 8.20/10 CGPA
+| Area | Focus |
+| --- | --- |
+| Cloud & Compute | AWS (EC2, VPC, ALB, Auto Scaling, Lambda, API Gateway) |
+| Storage & CDN | S3, EBS, EFS, CloudFront, Route 53, Origin Access Control (OAC) |
+| Databases & Migration | RDS, PostgreSQL, MySQL, Redshift, AWS DMS, AWS DataSync |
+| IaC & Automation | CloudFormation, YAML, JSON, Bash Scripting |
+| OS & Monitoring | Red Hat Enterprise Linux (RHEL), Amazon Linux, CloudWatch Agent |
+| Education | B.Tech in Electronics & Communication Engineering, Asansol Engineering College · 8.20/10 CGPA |
 
 ## Technical skills
 
@@ -138,10 +140,10 @@ I'm an **AWS Cloud Engineer** passionate about architecting scalable cloud infra
 
 <div align="center">
 
-<img height="170" alt="GitHub contribution statistics" src="https://vercel.app" />
-<img height="170" alt="Most-used programming languages" src="https://vercel.app" />
+<img height="170" src="https://vercel.app" />
+<img height="170" src="https://vercel.app" />
 
-<img width="96%" alt="GitHub contribution activity graph" src="https://vercel.app" />
+<img width="96%" src="https://vercel.app" />
 
 </div>
 
@@ -162,12 +164,12 @@ I'm open to **AWS Cloud Engineer**, **Cloud Infrastructure**, and **DevOps** opp
 
 <div align="center">
 
-<img src="https://komarev.com" alt="Profile Views" />
+<img src="https://komarev.com" />
 
 <br/><br/>
 
 <em>Build. Automate. Scale. Secure. — Engineering reliable cloud infrastructure, one architecture at a time.</em>
 
-<img src="https://vercel.app" width="100%" alt="" />
+<img src="https://vercel.app" width="100%" />
 
 </div>
