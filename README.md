@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://vercel.app" width="100%" />
+![Header Banner](https://vercel.app)
 
 # Hi, I'm Ankit Singh 👋
 
@@ -8,19 +8,12 @@
 
 Building scalable, secure, highly available and automated cloud infrastructure using AWS.
 
-<p>
-  <a href="https://github.com"><strong>Portfolio</strong></a> •
-  <a href="https://github.com"><strong>GitHub</strong></a> •
-  <a href="https://linkedin.com"><strong>LinkedIn</strong></a> •
-  <a href="mailto:ankit05singh2002@gmail.com"><strong>Email</strong></a>
-</p>
+[Portfolio](https://github.com) • [GitHub](https://github.com) • [LinkedIn](https://linkedin.com) • [Email](mailto:ankit05singh2002@gmail.com)
 
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![AWS](https://shields.io)
+![Linux](https://shields.io)
+![Cloud](https://shields.io)
+![IaC](https://shields.io)
 
 </div>
 
@@ -100,17 +93,17 @@ I'm an **AWS Cloud Engineer** passionate about architecting scalable cloud infra
 
 ## 🖥️ Technologies & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev" />
-</p>
+![Technologies & Tools](https://skillicons.dev)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://demolab.com" />
+
+![GitHub Stats](https://vercel.app)
+![GitHub Streak](https://demolab.com)
+
 </div>
 
 ---
@@ -133,20 +126,16 @@ I'm an **AWS Cloud Engineer** passionate about architecting scalable cloud infra
 
 <div align="center">
 
-<p>
-  <a href="https://github.com"><img src="https://shields.io" /></a>
-  <a href="mailto:ankit05singh2002@gmail.com"><img src="https://shields.io" /></a>
-  <a href="https://linkedin.com"><img src="https://shields.io" /></a>
-  <a href="https://github.com"><img src="https://shields.io" /></a>
-</p>
+[![Portfolio](https://shields.io)](https://github.com)
+[![Email](https://shields.io)](mailto:ankit05singh2002@gmail.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![GitHub](https://shields.io)](https://github.com)
 
-<img src="https://komarev.com" />
-
-<br/><br/>
+<br/>
 
 **Build. Automate. Scale. Secure.**  
 *Engineering reliable cloud infrastructure, one architecture at a time.*
 
-<img src="https://vercel.app" width="100%" />
+![Footer Banner](https://vercel.app)
 
 </div>
