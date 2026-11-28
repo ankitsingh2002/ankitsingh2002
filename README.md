@@ -1,7 +1,5 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=210&section=header&text=Ankit%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AWS%20Cloud%20Engineer%20%7C%20Cloud%20Infrastructure%20%26%20Architecture&descAlignY=62&descSize=15" width="100%" />
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F2027,50:203A43,100:2C5364&text=ANKIT%20SINGH&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AWS%20CLOUD%20ENGINEER%20%7C%20CLOUD%20INFRASTRUCTURE&descSize=14&descAlignY=60" width="100%" />
 
 # Hi, I'm Ankit Singh 👋
 
