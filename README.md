@@ -28,7 +28,7 @@
 
 ---
 
-## About me
+## 👨‍💻 About Me
 
 I'm an aspiring AWS Cloud Engineer focused on cloud infrastructure, deployment automation, Linux administration, and DevOps practices. I enjoy working on infrastructure challenges involving networking, scalability, security, monitoring, and application deployment.
 
@@ -40,7 +40,7 @@ Professional background: Project Management and end-to-end project execution, wi
 
 Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps opportunities.
 
-## At a glance
+## 🧠 Core Cloud & Infrastructure Skills
 
 | Area | Focus |
 |---|---|
@@ -54,7 +54,7 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 | Application deployment | Apache, Tomcat, Java |
 | Education | B.Tech, Electronics & Communication Engineering · 8.20/10 CGPA |
 
-## Technical skills
+## 🖥️ Technologies & Tools
 
 **Cloud platform:** AWS, EC2, VPC, S3, EBS, EFS, RDS, IAM, Lambda, API Gateway
 
@@ -76,7 +76,7 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 
 ---
 
-## Experience
+## 💼 Professional Experience
 
 ### Project Manager · Livspace
 
@@ -132,7 +132,7 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 * **Observability:** Centralized logs, metrics and CloudWatch alarms.
 
 
-## Professional strengths
+## 🎯 Professional Strengths
 
 - End-to-end project execution and delivery coordination.
 - Cross-functional collaboration with clients, vendors, and internal teams.
@@ -140,17 +140,16 @@ Location: Asansol, West Bengal, India · Open to relevant AWS Cloud and DevOps o
 - Planning, ownership, and milestone management.
 - Continuous learning and practical cloud engineering.
 
-## GitHub activity
+## 📊 GitHub Statistics
 
 <div align="center">
 <img height="170" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=ankitsingh2002&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true" />
 <img height="170" alt="Most-used programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitsingh2002&layout=compact&langs_count=6&theme=transparent&hide_border=true" />
-<img width="96%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitsingh2002&theme=github-compact&hide_border=true" />
 </div>
 
 
 
-## Education
+## 🎓 Education
 
 **Bachelor of Technology (B.Tech) — Electronics & Communication Engineering**
 
@@ -160,7 +159,7 @@ CGPA: 8.20/10
 
 Relevant foundations: Computer Networks, Operating Systems, and Engineering Fundamentals.
 
-## Let's connect
+## 🤝 Let's Connect
 
 I'm interested in AWS Cloud Engineer, Cloud Infrastructure, and DevOps opportunities—especially work involving cloud architecture, automation, deployment workflows, and infrastructure management.
 
